@@ -1,2 +1,2 @@
 # JavaPracticeHacktoberfest2018
-Pull Request Github Practice for hacktoberfest
+This repository is useful for practicing basic Java programs and GitHub pull requests.
